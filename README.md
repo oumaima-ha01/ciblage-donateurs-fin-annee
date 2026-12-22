@@ -82,4 +82,4 @@ Ces résultats viennent de données simulées : ils illustrent la méthode et se
 - Réduction d'impôt affichée sur les bulletins : 75 % jusqu'à 1 000 € de dons, puis 66 % dans la limite de 20 % du revenu imposable.
 
 ## Voir le tableau de bord en ligne
-https://oumaima-ha01.github.io/ciblage-donateurs-fin-annee/tableau-de-bord/`.
+https://oumaima-ha01.github.io/ciblage-donateurs-fin-annee/tableau-de-bord/
