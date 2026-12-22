@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Projet de démonstration de compétences, avec des données entièrement fictives.**
 >
-> - Ce dépôt a été réalisé par **Oumaima Hannoun** dans le cadre d'une candidature, uniquement pour montrer une méthode de travail : segmentation, ciblage, requêtes SQL et tableau de bord.
+> - Ce dépôt a été réalisé par **Oumaima ** dans le cadre d'une candidature, uniquement pour montrer une méthode de travail : segmentation, ciblage, requêtes SQL et tableau de bord.
 > - Toutes les données sont générées au hasard par `src/generer_donnees.py`. Les noms, les dons, les campagnes et les comportements sont inventés et ne correspondent à aucune personne réelle.
 > - Les chiffres produits ne décrivent pas Apprentis d'Auteuil ni ses donateurs. Seuls les chiffres cités avec leur source dans la proposition jointe à la candidature sont publics.
 > - Ce dépôt n'est ni affilié à Apprentis d'Auteuil, ni relu, ni validé par la fondation.
