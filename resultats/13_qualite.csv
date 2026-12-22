@@ -1,0 +1,9 @@
+controle,nombre
+"Fiches en double (même prénom, nom, code postal)",141
+Emails mal formés,165
+Code postal manquant,243
+Adresses NPAI (courrier revenu),484
+Décédés ou opposés ayant reçu le dernier courrier,151
+Dons à 0 € ou négatifs,9
+Dons datés dans le futur,6
+Dons sans donateur connu,0

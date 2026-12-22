@@ -1,0 +1,63 @@
+id_campagne,libelle,date_envoi,canal,cout_unitaire
+JA19,Vœux et nouvelles de l'année 2019,2019-01-14,courrier,0.85
+PR19,Appel de printemps 2019,2019-03-18,courrier,0.85
+IF19,Appel IFI 2019,2019-04-28,courrier,1.4
+ET19,Lettre d'été 2019,2019-06-12,email,0.01
+RE19,Appel de rentrée 2019,2019-09-16,courrier,0.85
+FA19,"Fin d'année, courrier 2019",2019-11-20,courrier,0.95
+FE19,"Fin d'année, email 2019",2019-12-12,email,0.01
+FR19,Relance du 31 décembre 2019,2019-12-29,email,0.01
+JA20,Vœux et nouvelles de l'année 2020,2020-01-14,courrier,0.85
+PR20,Appel de printemps 2020,2020-03-18,courrier,0.85
+IF20,Appel IFI 2020,2020-04-28,courrier,1.4
+ET20,Lettre d'été 2020,2020-06-12,email,0.01
+RE20,Appel de rentrée 2020,2020-09-16,courrier,0.85
+FA20,"Fin d'année, courrier 2020",2020-11-20,courrier,0.95
+FE20,"Fin d'année, email 2020",2020-12-12,email,0.01
+FR20,Relance du 31 décembre 2020,2020-12-29,email,0.01
+JA21,Vœux et nouvelles de l'année 2021,2021-01-14,courrier,0.85
+PR21,Appel de printemps 2021,2021-03-18,courrier,0.85
+IF21,Appel IFI 2021,2021-04-28,courrier,1.4
+ET21,Lettre d'été 2021,2021-06-12,email,0.01
+RE21,Appel de rentrée 2021,2021-09-16,courrier,0.85
+FA21,"Fin d'année, courrier 2021",2021-11-20,courrier,0.95
+FE21,"Fin d'année, email 2021",2021-12-12,email,0.01
+FR21,Relance du 31 décembre 2021,2021-12-29,email,0.01
+JA22,Vœux et nouvelles de l'année 2022,2022-01-14,courrier,0.85
+PR22,Appel de printemps 2022,2022-03-18,courrier,0.85
+IF22,Appel IFI 2022,2022-04-28,courrier,1.4
+ET22,Lettre d'été 2022,2022-06-12,email,0.01
+RE22,Appel de rentrée 2022,2022-09-16,courrier,0.85
+FA22,"Fin d'année, courrier 2022",2022-11-20,courrier,0.95
+FE22,"Fin d'année, email 2022",2022-12-12,email,0.01
+FR22,Relance du 31 décembre 2022,2022-12-29,email,0.01
+JA23,Vœux et nouvelles de l'année 2023,2023-01-14,courrier,0.85
+PR23,Appel de printemps 2023,2023-03-18,courrier,0.85
+IF23,Appel IFI 2023,2023-04-28,courrier,1.4
+ET23,Lettre d'été 2023,2023-06-12,email,0.01
+RE23,Appel de rentrée 2023,2023-09-16,courrier,0.85
+FA23,"Fin d'année, courrier 2023",2023-11-20,courrier,0.95
+FE23,"Fin d'année, email 2023",2023-12-12,email,0.01
+FR23,Relance du 31 décembre 2023,2023-12-29,email,0.01
+JA24,Vœux et nouvelles de l'année 2024,2024-01-14,courrier,0.85
+PR24,Appel de printemps 2024,2024-03-18,courrier,0.85
+IF24,Appel IFI 2024,2024-04-28,courrier,1.4
+ET24,Lettre d'été 2024,2024-06-12,email,0.01
+RE24,Appel de rentrée 2024,2024-09-16,courrier,0.85
+FA24,"Fin d'année, courrier 2024",2024-11-20,courrier,0.95
+FE24,"Fin d'année, email 2024",2024-12-12,email,0.01
+FR24,Relance du 31 décembre 2024,2024-12-29,email,0.01
+JA25,Vœux et nouvelles de l'année 2025,2025-01-14,courrier,0.85
+PR25,Appel de printemps 2025,2025-03-18,courrier,0.85
+IF25,Appel IFI 2025,2025-04-28,courrier,1.4
+ET25,Lettre d'été 2025,2025-06-12,email,0.01
+RE25,Appel de rentrée 2025,2025-09-16,courrier,0.85
+FA25,"Fin d'année, courrier 2025",2025-11-20,courrier,0.95
+FE25,"Fin d'année, email 2025",2025-12-12,email,0.01
+FR25,Relance du 31 décembre 2025,2025-12-29,email,0.01
+JA26,Vœux et nouvelles de l'année 2026,2026-01-14,courrier,0.85
+PR26,Appel de printemps 2026,2026-03-18,courrier,0.85
+IF26,Appel IFI 2026,2026-04-28,courrier,1.4
+ET26,Lettre d'été 2026,2026-06-12,email,0.01
+RE26,Appel de rentrée 2026,2026-09-16,courrier,0.85
+FA26,"Fin d'année, courrier 2026",2026-11-20,courrier,0.95

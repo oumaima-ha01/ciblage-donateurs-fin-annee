@@ -1,0 +1,27 @@
+segment,canal_fa26,envois,temoins,cout_envoi,demande_1_moyenne
+Grands donateurs,courrier personnalisé + appel,208,0,1029.6,589.0
+Grands donateurs,aucun,5,0,0.0,1286.0
+Grands donateurs,email,4,0,0.04,738.0
+Réguliers,email de remerciement,354,0,3.54,29.0
+Réguliers,aucun,274,0,0.0,29.0
+Fidèles,courrier + email,437,42,419.52,67.0
+Fidèles,courrier,396,51,376.2,68.0
+Fidèles,email,27,5,0.27,62.0
+Fidèles,aucun,24,5,0.0,63.0
+Nouveaux,courrier,603,64,572.85,44.0
+Nouveaux,courrier + email,568,61,545.28,46.0
+Nouveaux,email,36,6,0.36,56.0
+Nouveaux,aucun,30,6,0.0,40.0
+Occasionnels,courrier,315,34,299.25,61.0
+Occasionnels,courrier + email,291,27,279.36,61.0
+Occasionnels,aucun,18,0,0.0,72.0
+Occasionnels,email,16,3,0.16,56.0
+À réveiller,courrier,689,97,654.55,46.0
+À réveiller,courrier + email,646,71,620.16,48.0
+À réveiller,email,46,4,0.46,57.0
+À réveiller,aucun,37,5,0.0,50.0
+Endormis,email,533,52,5.33,52.0
+Endormis,aucun,483,54,0.0,39.0
+Endormis,courrier allégé,68,13,40.8,219.0
+Perdus,aucun,2451,251,0.0,51.0
+Perdus,email,2098,242,20.98,52.0
